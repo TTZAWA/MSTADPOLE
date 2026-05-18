@@ -1,5 +1,5 @@
 # MSTADPOLE
-M.S.T.A.D.P.O.L.E. is an 11th grade iETCs project made by three Jacob and Jerri-Anns' High Tech High students (with help from a fourth anonymous student) (including the repo creator). 
+M.S.T.A.D.P.O.L.E. is an 11th grade iETCs project made by three Gary and Jerri-Anns' High Tech High students (with help from a fourth anonymous student) (including the repo creator). 
 
 iETCs stands for integrated Engineering Technology, and Computer Science and was taught by Kalle Palmer.
 
